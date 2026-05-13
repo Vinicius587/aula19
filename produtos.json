@@ -1,0 +1,34 @@
+[
+    {
+        "sku": "HW-001",
+        "nome": "Placa de Vídeo RTX 4060",
+        "categoria": "Hardware",
+        "preco": 2450.00,
+        "estoque": 15
+    },
+    {
+        "sku": "HW-002",
+        "nome": "Processador Intel Core i5",
+        "categoria": "Hardware",
+        "preco": 1200.50,
+        "estoque": 0
+    },{
+        "sku": "HW-003",
+        "nome": "Teclado Mecânico Switch Blue",
+        "categoria": "Perifericos",
+        "preco": 350.00,
+        "estoque": 25
+    },{
+        "sku": "HW-004",
+        "nome": "Monitor Gamer 144Hz 24 Pol",
+        "categoria": "Monitores",
+        "preco": 1100.00,
+        "estoque": 5
+    },{
+        "sku": "Hw-005",
+        "nome": "Mouse Gamer 10000 DPI",
+        "categoria": "Periféricos",
+        "preco": 180.00,
+        "estoque": 40
+    }
+]
